@@ -4,11 +4,12 @@ End-to-end object detection pipeline trained on a custom 8-species bird dataset 
 
 ## What We Set Out to Solve
 
-1. **High Accuracy on a Small & Imbalanced Dataset:** With only `320` labeled images and severe class imbalance (from `72` `kingfisher` boxes down to `11` `lesser_coucal` boxes), standard training under-fits rare species. We addressed this with:
+1. **Custom Local Dataset Collection & Annotation:** Public datasets rarely cover regional bird species accurately, so we curated and collected images matching our local bird species and manually annotated them (`320` images, `355` bounding boxes across 8 species using Label Studio).
+2. **High Accuracy on a Small & Imbalanced Dataset:** With only `320` labeled images and severe class imbalance (from `72` `kingfisher` boxes down to `11` `lesser_coucal` boxes), standard training under-fits rare species. We addressed this with:
    - **Stratified 80/20 splitting** grouped by each image's rarest class so every species appears in both `train` and `val`.
    - **Train-only minority oversampling (`albumentations`)** to balance underrepresented classes up toward `45` boxes without leaking into validation.
    - **High-resolution multi-scale training** (`imgsz=800`, `multi_scale=0.2`, `epochs=150`, `patience=35`, cosine LR, `dropout=0.1`, `mixup=0.15`, `mosaic=1.0`, `erasing=0.2`).
-2. **Deployment & Runtime Benchmarking:** Evaluate real-world inference speed (**FPS** and **ms latency**) and detection consistency on `video/kingfisher.mp4` (`211` frames at `800x800`) across both **Apple Silicon (Mac)** and **NVIDIA GPU (Google Colab T4)**.
+3. **Deployment & Runtime Benchmarking:** Evaluate real-world inference speed (**FPS** and **ms latency**) and detection consistency on `video/kingfisher.mp4` (`211` frames at `800x800`) across both **Apple Silicon (Mac)** and **NVIDIA GPU (Google Colab T4)**.
 
 ---
 
