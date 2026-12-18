@@ -1,0 +1,62 @@
+[
+  {
+    "model": "best.pt",
+    "device": "mps",
+    "frames": 211,
+    "total_detections": 222,
+    "detected_classes": {
+      "greater_racket_tailed_drongo": 29,
+      "kingfisher": 158,
+      "sunbird": 35
+    },
+    "mean_inf_ms": 15.85,
+    "p50_inf_ms": 14.06,
+    "p95_inf_ms": 24.14,
+    "min_inf_ms": 10.26,
+    "max_inf_ms": 26.85,
+    "inf_fps": 63.1,
+    "mean_e2e_ms": 40.52,
+    "e2e_fps": 24.68,
+    "output_video": "/Users/hari/Downloads/birds_annotted/inference/outputs/kingfisher_pt.mp4"
+  },
+  {
+    "model": "best.onnx",
+    "device": "cpu",
+    "frames": 211,
+    "total_detections": 222,
+    "detected_classes": {
+      "greater_racket_tailed_drongo": 45,
+      "kingfisher": 140,
+      "sunbird": 37
+    },
+    "mean_inf_ms": 25.26,
+    "p50_inf_ms": 25.2,
+    "p95_inf_ms": 26.27,
+    "min_inf_ms": 24.05,
+    "max_inf_ms": 27.84,
+    "inf_fps": 39.58,
+    "mean_e2e_ms": 49.36,
+    "e2e_fps": 20.26,
+    "output_video": "/Users/hari/Downloads/birds_annotted/inference/outputs/kingfisher_onnx.mp4"
+  },
+  {
+    "model": "best.mlpackage",
+    "device": "CoreML",
+    "frames": 211,
+    "total_detections": 213,
+    "detected_classes": {
+      "greater_racket_tailed_drongo": 39,
+      "kingfisher": 138,
+      "sunbird": 36
+    },
+    "mean_inf_ms": 13.98,
+    "p50_inf_ms": 13.85,
+    "p95_inf_ms": 14.86,
+    "min_inf_ms": 12.1,
+    "max_inf_ms": 15.84,
+    "inf_fps": 71.52,
+    "mean_e2e_ms": 37.52,
+    "e2e_fps": 26.65,
+    "output_video": "/Users/hari/Downloads/birds_annotted/inference/outputs/kingfisher_mlpackage.mp4"
+  }
+]

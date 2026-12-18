@@ -1,0 +1,8 @@
+common_myna
+greater_racket_tailed_drongo
+kingfisher
+lesser_coucal
+oriental_magpie_robin
+red_whiskered_bulbul
+sunbird
+white_cheeked_barbet

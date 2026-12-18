@@ -1,0 +1,102 @@
+[
+  {
+    "label": "PyTorch FP32 (CUDA)",
+    "model": "best.pt",
+    "gpu": "Tesla T4",
+    "frames": 211,
+    "total_detections": 227,
+    "detected_classes": {
+      "greater_racket_tailed_drongo": 32,
+      "kingfisher": 157,
+      "sunbird": 38
+    },
+    "mean_inf_ms": 23.23,
+    "p50_inf_ms": 21.9,
+    "p95_inf_ms": 33.65,
+    "min_inf_ms": 18.75,
+    "max_inf_ms": 48.89,
+    "inf_fps": 43.05,
+    "e2e_fps": 19.16,
+    "output_video": "/content/trt_outputs/kingfisher_pytorch_fp32_cuda.mp4"
+  },
+  {
+    "label": "PyTorch FP16 (CUDA)",
+    "model": "best.pt",
+    "gpu": "Tesla T4",
+    "frames": 211,
+    "total_detections": 227,
+    "detected_classes": {
+      "greater_racket_tailed_drongo": 32,
+      "kingfisher": 157,
+      "sunbird": 38
+    },
+    "mean_inf_ms": 24.78,
+    "p50_inf_ms": 23.63,
+    "p95_inf_ms": 33.12,
+    "min_inf_ms": 19.58,
+    "max_inf_ms": 59.48,
+    "inf_fps": 40.36,
+    "e2e_fps": 18.17,
+    "output_video": "/content/trt_outputs/kingfisher_pytorch_fp16_cuda.mp4"
+  },
+  {
+    "label": "ONNX Runtime (CUDA)",
+    "model": "best.onnx",
+    "gpu": "Tesla T4",
+    "frames": 211,
+    "total_detections": 225,
+    "detected_classes": {
+      "greater_racket_tailed_drongo": 46,
+      "kingfisher": 140,
+      "sunbird": 39
+    },
+    "mean_inf_ms": 19.42,
+    "p50_inf_ms": 19.33,
+    "p95_inf_ms": 22.26,
+    "min_inf_ms": 16.71,
+    "max_inf_ms": 30.48,
+    "inf_fps": 51.5,
+    "e2e_fps": 21.09,
+    "output_video": "/content/trt_outputs/kingfisher_onnx_runtime_cuda.mp4"
+  },
+  {
+    "label": "TensorRT FP32",
+    "model": "best_fp32.engine",
+    "gpu": "Tesla T4",
+    "frames": 211,
+    "total_detections": 225,
+    "detected_classes": {
+      "greater_racket_tailed_drongo": 46,
+      "kingfisher": 140,
+      "sunbird": 39
+    },
+    "mean_inf_ms": 15.89,
+    "p50_inf_ms": 14.88,
+    "p95_inf_ms": 22.76,
+    "min_inf_ms": 13.01,
+    "max_inf_ms": 25.54,
+    "inf_fps": 62.93,
+    "e2e_fps": 21.42,
+    "output_video": "/content/trt_outputs/kingfisher_tensorrt_fp32.mp4"
+  },
+  {
+    "label": "TensorRT FP16",
+    "model": "best_fp16.engine",
+    "gpu": "Tesla T4",
+    "frames": 211,
+    "total_detections": 224,
+    "detected_classes": {
+      "greater_racket_tailed_drongo": 46,
+      "kingfisher": 138,
+      "sunbird": 40
+    },
+    "mean_inf_ms": 12.47,
+    "p50_inf_ms": 11.17,
+    "p95_inf_ms": 18.84,
+    "min_inf_ms": 9.4,
+    "max_inf_ms": 27.38,
+    "inf_fps": 80.16,
+    "e2e_fps": 21.77,
+    "output_video": "/content/trt_outputs/kingfisher_tensorrt_fp16.mp4"
+  }
+]

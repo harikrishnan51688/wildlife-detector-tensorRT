@@ -1,0 +1,41 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "common_myna"
+    },
+    {
+      "id": 1,
+      "name": "greater_racket_tailed_drongo"
+    },
+    {
+      "id": 2,
+      "name": "kingfisher"
+    },
+    {
+      "id": 3,
+      "name": "lesser_coucal"
+    },
+    {
+      "id": 4,
+      "name": "oriental_magpie_robin"
+    },
+    {
+      "id": 5,
+      "name": "red_whiskered_bulbul"
+    },
+    {
+      "id": 6,
+      "name": "sunbird"
+    },
+    {
+      "id": 7,
+      "name": "white_cheeked_barbet"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}

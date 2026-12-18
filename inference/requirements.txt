@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+onnx>=1.12.0,<2.0.0
+onnxslim>=0.1.82
+onnxruntime
+coremltools
+scikit-learn<=1.5.1
+numpy
+torch
